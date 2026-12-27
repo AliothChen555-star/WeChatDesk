@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信桌面助手"
+  short_description: "查看微信会话、文件和朋友圈，按授权发送消息、互动和发表动态"
+  default_prompt: "用 $wechat-desk 查看当前微信会话的可见消息，只总结内容，不发送。"

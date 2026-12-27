@@ -1,0 +1,10 @@
+# 复制到 local.toml。只有配置本机接收目录后才能进行文件索引。
+# received_root = 'D:\WeChat\xwechat_files\你的账号目录\msg\file'
+# allowlist 限制接收对象，read_only 禁止起草与提交，open 允许预演和逐次提交给未屏蔽的目标。
+mode = "allowlist"
+allowlist = ["文件传输助手"]
+blocklist = []
+# 空列表允许用户指定的本地普通文件，设置后只允许这些目录及其子目录。
+send_roots = []
+# 朋友圈独立开关。private_only 仅允许自己可见的动态，confirm 允许逐条预演并提交。
+moments_mode = "read_only"
